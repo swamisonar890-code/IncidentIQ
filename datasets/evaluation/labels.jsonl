@@ -1,0 +1,50 @@
+{"id": "E000", "expected_cause": "Database connection pool exhaustion", "relevant_source": "Database pool tuning.md"}
+{"id": "E001", "expected_cause": "Memory exhaustion", "relevant_source": "Heap growth runbook.md"}
+{"id": "E002", "expected_cause": "Upstream request timeout", "relevant_source": "Upstream latency runbook.md"}
+{"id": "E003", "expected_cause": "Service unavailable", "relevant_source": "Service availability runbook.md"}
+{"id": "E004", "expected_cause": "Incompatible deployment", "relevant_source": "Release rollback runbook.md"}
+{"id": "E005", "expected_cause": "CPU saturation", "relevant_source": "CPU saturation runbook.md"}
+{"id": "E006", "expected_cause": "Dependency failure", "relevant_source": "Dependency isolation runbook.md"}
+{"id": "E007", "expected_cause": "Database deadlock", "relevant_source": "Transaction lock runbook.md"}
+{"id": "E008", "expected_cause": "Invalid configuration", "relevant_source": "Configuration validation runbook.md"}
+{"id": "E009", "expected_cause": "Cascading dependency failure", "relevant_source": "Cascading failure runbook.md"}
+{"id": "E010", "expected_cause": "Database connection pool exhaustion", "relevant_source": "Database pool tuning.md"}
+{"id": "E011", "expected_cause": "Memory exhaustion", "relevant_source": "Heap growth runbook.md"}
+{"id": "E012", "expected_cause": "Upstream request timeout", "relevant_source": "Upstream latency runbook.md"}
+{"id": "E013", "expected_cause": "Service unavailable", "relevant_source": "Service availability runbook.md"}
+{"id": "E014", "expected_cause": "Incompatible deployment", "relevant_source": "Release rollback runbook.md"}
+{"id": "E015", "expected_cause": "CPU saturation", "relevant_source": "CPU saturation runbook.md"}
+{"id": "E016", "expected_cause": "Dependency failure", "relevant_source": "Dependency isolation runbook.md"}
+{"id": "E017", "expected_cause": "Database deadlock", "relevant_source": "Transaction lock runbook.md"}
+{"id": "E018", "expected_cause": "Invalid configuration", "relevant_source": "Configuration validation runbook.md"}
+{"id": "E019", "expected_cause": "Cascading dependency failure", "relevant_source": "Cascading failure runbook.md"}
+{"id": "E020", "expected_cause": "Database connection pool exhaustion", "relevant_source": "Database pool tuning.md"}
+{"id": "E021", "expected_cause": "Memory exhaustion", "relevant_source": "Heap growth runbook.md"}
+{"id": "E022", "expected_cause": "Upstream request timeout", "relevant_source": "Upstream latency runbook.md"}
+{"id": "E023", "expected_cause": "Service unavailable", "relevant_source": "Service availability runbook.md"}
+{"id": "E024", "expected_cause": "Incompatible deployment", "relevant_source": "Release rollback runbook.md"}
+{"id": "E025", "expected_cause": "CPU saturation", "relevant_source": "CPU saturation runbook.md"}
+{"id": "E026", "expected_cause": "Dependency failure", "relevant_source": "Dependency isolation runbook.md"}
+{"id": "E027", "expected_cause": "Database deadlock", "relevant_source": "Transaction lock runbook.md"}
+{"id": "E028", "expected_cause": "Invalid configuration", "relevant_source": "Configuration validation runbook.md"}
+{"id": "E029", "expected_cause": "Cascading dependency failure", "relevant_source": "Cascading failure runbook.md"}
+{"id": "E030", "expected_cause": "Database connection pool exhaustion", "relevant_source": "Database pool tuning.md"}
+{"id": "E031", "expected_cause": "Memory exhaustion", "relevant_source": "Heap growth runbook.md"}
+{"id": "E032", "expected_cause": "Upstream request timeout", "relevant_source": "Upstream latency runbook.md"}
+{"id": "E033", "expected_cause": "Service unavailable", "relevant_source": "Service availability runbook.md"}
+{"id": "E034", "expected_cause": "Incompatible deployment", "relevant_source": "Release rollback runbook.md"}
+{"id": "E035", "expected_cause": "CPU saturation", "relevant_source": "CPU saturation runbook.md"}
+{"id": "E036", "expected_cause": "Dependency failure", "relevant_source": "Dependency isolation runbook.md"}
+{"id": "E037", "expected_cause": "Database deadlock", "relevant_source": "Transaction lock runbook.md"}
+{"id": "E038", "expected_cause": "Invalid configuration", "relevant_source": "Configuration validation runbook.md"}
+{"id": "E039", "expected_cause": "Cascading dependency failure", "relevant_source": "Cascading failure runbook.md"}
+{"id": "E040", "expected_cause": "Database connection pool exhaustion", "relevant_source": "Database pool tuning.md"}
+{"id": "E041", "expected_cause": "Memory exhaustion", "relevant_source": "Heap growth runbook.md"}
+{"id": "E042", "expected_cause": "Upstream request timeout", "relevant_source": "Upstream latency runbook.md"}
+{"id": "E043", "expected_cause": "Service unavailable", "relevant_source": "Service availability runbook.md"}
+{"id": "E044", "expected_cause": "Incompatible deployment", "relevant_source": "Release rollback runbook.md"}
+{"id": "E045", "expected_cause": "CPU saturation", "relevant_source": "CPU saturation runbook.md"}
+{"id": "E046", "expected_cause": "Dependency failure", "relevant_source": "Dependency isolation runbook.md"}
+{"id": "E047", "expected_cause": "Database deadlock", "relevant_source": "Transaction lock runbook.md"}
+{"id": "E048", "expected_cause": "Invalid configuration", "relevant_source": "Configuration validation runbook.md"}
+{"id": "E049", "expected_cause": "Cascading dependency failure", "relevant_source": "Cascading failure runbook.md"}

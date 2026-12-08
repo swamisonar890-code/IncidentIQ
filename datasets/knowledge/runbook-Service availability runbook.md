@@ -1,0 +1,1 @@
+Service availability runbook. Symptoms: ConnectionRefused: upstream service unavailable. Inspect error_pct against the healthy baseline. Hypothesis: Service unavailable. Verify using independent diagnostics. Suggested sandbox action: restart. Do not treat correlation as proof.

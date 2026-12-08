@@ -1,0 +1,1 @@
+{"services": ["gateway", "auth", "payment", "order", "inventory", "notification", "database"], "edges": [["gateway", "auth"], ["gateway", "order"], ["order", "payment"], ["order", "inventory"], ["order", "notification"], ["payment", "database"], ["auth", "database"], ["inventory", "database"]]}

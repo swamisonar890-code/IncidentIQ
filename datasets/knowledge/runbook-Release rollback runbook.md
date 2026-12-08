@@ -1,0 +1,1 @@
+Release rollback runbook. Symptoms: StartupError: incompatible release schema. Inspect error_pct against the healthy baseline. Hypothesis: Incompatible deployment. Verify using independent diagnostics. Suggested sandbox action: rollback. Do not treat correlation as proof.

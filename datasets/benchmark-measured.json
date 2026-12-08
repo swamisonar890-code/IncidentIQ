@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "mode": "vector",
+      "scenarios": 50,
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "mrr": 1.0,
+      "root_cause_accuracy": null,
+      "citation_id_validity": null,
+      "mean_latency_ms": 3.68
+    },
+    {
+      "mode": "hybrid",
+      "scenarios": 50,
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "mrr": 1.0,
+      "root_cause_accuracy": null,
+      "citation_id_validity": null,
+      "mean_latency_ms": 3.46
+    },
+    {
+      "mode": "agentic",
+      "scenarios": 50,
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "mrr": 1.0,
+      "root_cause_accuracy": 1.0,
+      "citation_id_validity": 1.0,
+      "mean_latency_ms": 7.56
+    }
+  ],
+  "limitations": "Synthetic known-signature cases, not independent generalization; citation ID validity is not semantic faithfulness. Standalone LLM and answer-level comparisons not run."
+}

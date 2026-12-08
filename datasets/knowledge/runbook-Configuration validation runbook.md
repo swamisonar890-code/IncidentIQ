@@ -1,0 +1,1 @@
+Configuration validation runbook. Symptoms: ConfigError: required issuer setting invalid. Inspect error_pct against the healthy baseline. Hypothesis: Invalid configuration. Verify using independent diagnostics. Suggested sandbox action: rollback. Do not treat correlation as proof.

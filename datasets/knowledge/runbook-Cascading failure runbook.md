@@ -1,0 +1,1 @@
+Cascading failure runbook. Symptoms: CircuitBreakerOpen: multiple downstream failures. Inspect error_pct against the healthy baseline. Hypothesis: Cascading dependency failure. Verify using independent diagnostics. Suggested sandbox action: diagnostic. Do not treat correlation as proof.

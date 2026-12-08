@@ -1,0 +1,1 @@
+Heap growth runbook. Symptoms: OutOfMemoryError: heap allocation failed. Inspect memory_pct against the healthy baseline. Hypothesis: Memory exhaustion. Verify using independent diagnostics. Suggested sandbox action: restart. Do not treat correlation as proof.

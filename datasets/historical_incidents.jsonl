@@ -1,0 +1,110 @@
+{"id": "H000", "service": "payment", "start": "2025-01-01T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H001", "service": "order", "start": "2025-01-02T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H002", "service": "gateway", "start": "2025-01-03T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H003", "service": "inventory", "start": "2025-01-04T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H004", "service": "auth", "start": "2025-01-05T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H005", "service": "notification", "start": "2025-01-06T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H006", "service": "order", "start": "2025-01-07T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H007", "service": "payment", "start": "2025-01-08T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H008", "service": "auth", "start": "2025-01-09T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H009", "service": "gateway", "start": "2025-01-10T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H010", "service": "payment", "start": "2025-01-11T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H011", "service": "order", "start": "2025-01-12T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H012", "service": "gateway", "start": "2025-01-13T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H013", "service": "inventory", "start": "2025-01-14T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H014", "service": "auth", "start": "2025-01-15T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H015", "service": "notification", "start": "2025-01-16T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H016", "service": "order", "start": "2025-01-17T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H017", "service": "payment", "start": "2025-01-18T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H018", "service": "auth", "start": "2025-01-19T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H019", "service": "gateway", "start": "2025-01-20T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H020", "service": "payment", "start": "2025-01-21T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H021", "service": "order", "start": "2025-01-22T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H022", "service": "gateway", "start": "2025-01-23T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H023", "service": "inventory", "start": "2025-01-24T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H024", "service": "auth", "start": "2025-01-25T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H025", "service": "notification", "start": "2025-01-26T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H026", "service": "order", "start": "2025-01-27T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H027", "service": "payment", "start": "2025-01-28T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H028", "service": "auth", "start": "2025-01-29T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H029", "service": "gateway", "start": "2025-01-30T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H030", "service": "payment", "start": "2025-01-31T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H031", "service": "order", "start": "2025-02-01T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H032", "service": "gateway", "start": "2025-02-02T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H033", "service": "inventory", "start": "2025-02-03T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H034", "service": "auth", "start": "2025-02-04T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H035", "service": "notification", "start": "2025-02-05T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H036", "service": "order", "start": "2025-02-06T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H037", "service": "payment", "start": "2025-02-07T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H038", "service": "auth", "start": "2025-02-08T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H039", "service": "gateway", "start": "2025-02-09T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H040", "service": "payment", "start": "2025-02-10T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H041", "service": "order", "start": "2025-02-11T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H042", "service": "gateway", "start": "2025-02-12T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H043", "service": "inventory", "start": "2025-02-13T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H044", "service": "auth", "start": "2025-02-14T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H045", "service": "notification", "start": "2025-02-15T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H046", "service": "order", "start": "2025-02-16T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H047", "service": "payment", "start": "2025-02-17T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H048", "service": "auth", "start": "2025-02-18T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H049", "service": "gateway", "start": "2025-02-19T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H050", "service": "payment", "start": "2025-02-20T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H051", "service": "order", "start": "2025-02-21T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H052", "service": "gateway", "start": "2025-02-22T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H053", "service": "inventory", "start": "2025-02-23T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H054", "service": "auth", "start": "2025-02-24T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H055", "service": "notification", "start": "2025-02-25T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H056", "service": "order", "start": "2025-02-26T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H057", "service": "payment", "start": "2025-02-27T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H058", "service": "auth", "start": "2025-02-28T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H059", "service": "gateway", "start": "2025-03-01T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H060", "service": "payment", "start": "2025-03-02T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H061", "service": "order", "start": "2025-03-03T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H062", "service": "gateway", "start": "2025-03-04T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H063", "service": "inventory", "start": "2025-03-05T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H064", "service": "auth", "start": "2025-03-06T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H065", "service": "notification", "start": "2025-03-07T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H066", "service": "order", "start": "2025-03-08T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H067", "service": "payment", "start": "2025-03-09T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H068", "service": "auth", "start": "2025-03-10T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H069", "service": "gateway", "start": "2025-03-11T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H070", "service": "payment", "start": "2025-03-12T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H071", "service": "order", "start": "2025-03-13T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H072", "service": "gateway", "start": "2025-03-14T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H073", "service": "inventory", "start": "2025-03-15T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H074", "service": "auth", "start": "2025-03-16T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H075", "service": "notification", "start": "2025-03-17T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H076", "service": "order", "start": "2025-03-18T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H077", "service": "payment", "start": "2025-03-19T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H078", "service": "auth", "start": "2025-03-20T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H079", "service": "gateway", "start": "2025-03-21T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H080", "service": "payment", "start": "2025-03-22T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H081", "service": "order", "start": "2025-03-23T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H082", "service": "gateway", "start": "2025-03-24T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H083", "service": "inventory", "start": "2025-03-25T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H084", "service": "auth", "start": "2025-03-26T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H085", "service": "notification", "start": "2025-03-27T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H086", "service": "order", "start": "2025-03-28T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H087", "service": "payment", "start": "2025-03-29T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H088", "service": "auth", "start": "2025-03-30T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H089", "service": "gateway", "start": "2025-03-31T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H090", "service": "payment", "start": "2025-04-01T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H091", "service": "order", "start": "2025-04-02T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H092", "service": "gateway", "start": "2025-04-03T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H093", "service": "inventory", "start": "2025-04-04T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H094", "service": "auth", "start": "2025-04-05T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H095", "service": "notification", "start": "2025-04-06T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H096", "service": "order", "start": "2025-04-07T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H097", "service": "payment", "start": "2025-04-08T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H098", "service": "auth", "start": "2025-04-09T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H099", "service": "gateway", "start": "2025-04-10T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}
+{"id": "H100", "service": "payment", "start": "2025-04-11T00:00:00+00:00", "synthetic": true, "cause": "Database connection pool exhaustion"}
+{"id": "H101", "service": "order", "start": "2025-04-12T00:00:00+00:00", "synthetic": true, "cause": "Memory exhaustion"}
+{"id": "H102", "service": "gateway", "start": "2025-04-13T00:00:00+00:00", "synthetic": true, "cause": "Upstream request timeout"}
+{"id": "H103", "service": "inventory", "start": "2025-04-14T00:00:00+00:00", "synthetic": true, "cause": "Service unavailable"}
+{"id": "H104", "service": "auth", "start": "2025-04-15T00:00:00+00:00", "synthetic": true, "cause": "Incompatible deployment"}
+{"id": "H105", "service": "notification", "start": "2025-04-16T00:00:00+00:00", "synthetic": true, "cause": "CPU saturation"}
+{"id": "H106", "service": "order", "start": "2025-04-17T00:00:00+00:00", "synthetic": true, "cause": "Dependency failure"}
+{"id": "H107", "service": "payment", "start": "2025-04-18T00:00:00+00:00", "synthetic": true, "cause": "Database deadlock"}
+{"id": "H108", "service": "auth", "start": "2025-04-19T00:00:00+00:00", "synthetic": true, "cause": "Invalid configuration"}
+{"id": "H109", "service": "gateway", "start": "2025-04-20T00:00:00+00:00", "synthetic": true, "cause": "Cascading dependency failure"}

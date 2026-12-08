@@ -1,0 +1,1 @@
+Database pool tuning. Symptoms: ConnectionPoolTimeout: all database connections in use. Inspect db_pool_used_pct against the healthy baseline. Hypothesis: Database connection pool exhaustion. Verify using independent diagnostics. Suggested sandbox action: restart. Do not treat correlation as proof.

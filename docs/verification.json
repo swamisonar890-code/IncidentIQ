@@ -1,0 +1,31 @@
+{
+  "python_tests": {
+    "status": "passed",
+    "count": 21,
+    "command": "cd backend && python -m pytest -q",
+    "output": "21 passed in 4.01s"
+  },
+  "node_syntax": "passed",
+  "sqlite_migrations": "passed (upgrade, check, downgrade, upgrade)",
+  "local_uvicorn_health": "passed (real HTTP launcher, registration, incident simulation, investigation, approval and resolved status)",
+  "launcher_preinstalled_mode": "passed",
+  "browser_e2e": "normal browser navigation blocked by administrator policy; in-process Chromium DOM + real API passed; no real network/origin/storage browser verification",
+  "docker_postgresql": "not run",
+  "neural_models": "not run",
+  "dataset_counts": {
+    "logs.jsonl": 13200,
+    "metrics.jsonl": 15400,
+    "historical_incidents.jsonl": 110,
+    "evaluation/observations.jsonl": 50,
+    "evaluation/labels.jsonl": 50,
+    "deployments": 132,
+    "technical_docs": 35,
+    "runbooks": 22
+  },
+  "python_compilation": "passed",
+  "browser_inprocess_command": "CHROMIUM_PATH=/usr/bin/chromium python backend/tests/browser_inprocess.py",
+  "release": "0.2.0",
+  "concurrency_sqlite": "passed (six simultaneous proposals, four simultaneous approval decisions, five simultaneous uploads)",
+  "fresh_dependency_install": "not run",
+  "github_actions": "configuration provided; not executed on GitHub"
+}

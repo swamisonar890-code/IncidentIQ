@@ -1,0 +1,1 @@
+CPU saturation runbook. Symptoms: WorkerOverloaded: CPU saturation. Inspect cpu_pct against the healthy baseline. Hypothesis: CPU saturation. Verify using independent diagnostics. Suggested sandbox action: scale. Do not treat correlation as proof.

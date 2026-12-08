@@ -1,0 +1,1 @@
+Dependency isolation runbook. Symptoms: DependencyError: inventory request failed. Inspect error_pct against the healthy baseline. Hypothesis: Dependency failure. Verify using independent diagnostics. Suggested sandbox action: diagnostic. Do not treat correlation as proof.

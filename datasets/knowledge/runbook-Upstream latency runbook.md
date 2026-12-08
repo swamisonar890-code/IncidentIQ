@@ -1,0 +1,1 @@
+Upstream latency runbook. Symptoms: UpstreamTimeout: request deadline exceeded. Inspect latency_ms against the healthy baseline. Hypothesis: Upstream request timeout. Verify using independent diagnostics. Suggested sandbox action: diagnostic. Do not treat correlation as proof.

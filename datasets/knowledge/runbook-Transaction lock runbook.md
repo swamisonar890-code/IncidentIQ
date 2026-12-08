@@ -1,0 +1,1 @@
+Transaction lock runbook. Symptoms: DeadlockDetected: transaction aborted. Inspect db_lock_wait_ms against the healthy baseline. Hypothesis: Database deadlock. Verify using independent diagnostics. Suggested sandbox action: diagnostic. Do not treat correlation as proof.
